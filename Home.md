@@ -45,6 +45,6 @@ New tab in the WooCommerce Reports page, "Wholesale sales by date".
 
 With this plugin, you can generate wholesale orders. The wholesale order page flow requires selecting a wholesaler first, then the product quantity selector modal will open (which is a replacement for the WooCommmere add-product modal). With this interface, you can add items in bulk to your order.
 
-![New Wholesale Order Page](images/wholesale-order-page.png)
+[![New Wholesale Order Page](images/wholesale-order-page.png)](images/wholesale-order-page.png)
 
-![New Wholesale Order Page Modal](images/wholesale-order-page-modal.png)
+[![New Wholesale Order Page Modal](images/wholesale-order-page-modal.png)](images/wholesale-order-page-modal.png)
