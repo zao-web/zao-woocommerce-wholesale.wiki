@@ -23,7 +23,7 @@ There are only 2 terms, 'Wholesale Only' (`wholesale-only`) and 'Wholesale + Ret
 
 Wholesale Only means the product's Catalog visibility is automatically set to *Hidden* when the product is saved.
 
-![Wholesale Category Metabox](images/wholesale-category-metabox.png)
+[![Wholesale Category Metabox](images/wholesale-category-metabox.png)](images/wholesale-category-metabox.png)
 
 ## Wholesale Pricing Margin
 
@@ -31,7 +31,7 @@ Plugin adds a new input/setting to the product's "General" settings which allows
 
 For example, if you have a $100 product, and sell it wholesale for $50, this value should be "2".
 
-![Wholesale margin product setting](images/wholesale-margin.png)
+[![Wholesale margin product setting](images/wholesale-margin.png)](images/wholesale-margin.png)
 
 ## Wholesaler User Role
 
