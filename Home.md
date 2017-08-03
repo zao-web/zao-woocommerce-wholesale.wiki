@@ -12,6 +12,7 @@ In the meantime, in no particular order:
 - [Wholesaler User Role](#wholesaler-user-role)
 - [Wholesale Sales Reports](#wholesale-sales-reports)
 - [New Wholesale Order Page](#new-wholesale-order-page)
+  - [New Wholesale Order Page Modal](#new-wholesale-order-page-modal)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -43,8 +44,12 @@ New tab in the WooCommerce Reports page, "Wholesale sales by date".
 
 ## New Wholesale Order Page
 
-With this plugin, you can generate wholesale orders. The wholesale order page flow requires selecting a wholesaler first, then the product quantity selector modal will open (which is a replacement for the WooCommmere add-product modal). With this interface, you can add items in bulk to your order.
+With this plugin, you can generate wholesale orders. The wholesale order page flow requires selecting a wholesaler first, then the product quantity selector modal will open (which is a replacement for the WooCommmere add-product modal). 
 
 [![New Wholesale Order Page](images/wholesale-order-page.png)](images/wholesale-order-page.png)
+
+### New Wholesale Order Page Modal
+
+With this interface, you can add items in bulk to your order. You can click on any item in the modal with a green arrow ![green arrow](images/green-arrow.png) or the items in the sidebar to filter/sort the products by that item. Also keep in mind, any items you add quantity will float to the top. This makes it simpler to review the items you are about to add to your order.
 
 [![New Wholesale Order Page Modal](images/wholesale-order-page-modal.png)](images/wholesale-order-page-modal.png)
