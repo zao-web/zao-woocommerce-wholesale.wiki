@@ -1,1 +1,50 @@
 Welcome to the zao-woocommerce-wholesale wiki!
+
+Better structured wiki coming...
+In the meantime, in no particular order:
+
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Wholesale Category](#wholesale-category)
+- [Wholesale Pricing Margin](#wholesale-pricing-margin)
+- [Wholesaler User Role](#wholesaler-user-role)
+- [Wholesale Sales Reports](#wholesale-sales-reports)
+- [New Wholesale Order Page](#new-wholesale-order-page)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+## Wholesale Category
+
+Plugin comes with a custom taxonomy, "Wholesale Category", which is used to determine which products are displayed in the wholesale order modal.
+
+There are only 2 terms, 'Wholesale Only' (`wholesale-only`) and 'Wholesale + Retail' (`wholesale`). 
+
+Wholesale Only means the product's Catalog visibility is automatically set to *Hidden*.
+
+![Wholesale Category Metabox](images/wholesale-category-metabox.png)
+
+## Wholesale Pricing Margin
+
+Plugin adds a new input/setting to the product's "General" settings which allows you to add your wholesale margin.
+
+For example, if you have a $100 product, and sell it wholesale for $50, this value should be "2".
+
+![Wholesale margin product setting](images/wholesale-margin.png)
+
+## Wholesaler User Role
+
+The plugin registers a new user role, "Wholesaler". Only users which have this role will be available for selection in the "New Wholesale Order" page.
+
+## Wholesale Sales Reports
+
+New tab in the WooCommerce Reports page, "Wholesale sales by date".
+
+## New Wholesale Order Page
+
+With this plugin, you can generate wholesale orders. The wholesale order page flow requires selecting a wholesaler first, then the product quantity selector modal will open (which is a replacement for the WooCommmere add-product modal). With this interface, you can add items in bulk to your order.
+
+![New Wholesale Order Page](images/wholesale-order-page.png)
+
+![New Wholesale Order Page Modal](images/wholesale-order-page-modal.png)
