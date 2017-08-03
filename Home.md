@@ -50,6 +50,6 @@ With this plugin, you can generate wholesale orders. The wholesale order page fl
 
 ### New Wholesale Order Page Modal
 
-With this interface, you can add items in bulk to your order. You can click on any item in the modal with a green arrow ![green arrow](images/green-arrow.png) or the items in the sidebar to filter/sort the products by that item. Also keep in mind, any items you add quantity will float to the top. This makes it simpler to review the items you are about to add to your order.
+With this interface, you can add items in bulk to your order. You can click on any item in the modal with a green arrow (![green arrow](images/green-arrow.png?v=1)) or the items in the sidebar to filter/sort the products by that item. Also keep in mind, any items you add quantity will float to the top. This makes it simpler to review the items you are about to add to your order.
 
 [![New Wholesale Order Page Modal](images/wholesale-order-page-modal.png)](images/wholesale-order-page-modal.png)
