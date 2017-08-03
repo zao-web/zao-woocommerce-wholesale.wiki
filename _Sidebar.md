@@ -1,0 +1,6 @@
+- [Wholesale Category](#wholesale-category)
+- [Wholesale Pricing Margin](#wholesale-pricing-margin)
+- [Wholesaler User Role](#wholesaler-user-role)
+- [Wholesale Sales Reports](#wholesale-sales-reports)
+- [New Wholesale Order Page](#new-wholesale-order-page)
+  - [New Wholesale Order Page Modal](#new-wholesale-order-page-modal)
