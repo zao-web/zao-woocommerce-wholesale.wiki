@@ -21,7 +21,7 @@ Plugin comes with a custom taxonomy, "Wholesale Category", which is used to dete
 
 There are only 2 terms, 'Wholesale Only' (`wholesale-only`) and 'Wholesale + Retail' (`wholesale`). 
 
-Wholesale Only means the product's Catalog visibility is automatically set to *Hidden*.
+Wholesale Only means the product's Catalog visibility is automatically set to *Hidden* when the product is saved.
 
 ![Wholesale Category Metabox](images/wholesale-category-metabox.png)
 
