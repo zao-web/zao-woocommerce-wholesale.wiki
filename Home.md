@@ -21,6 +21,8 @@ In order to set custom pricing for wholesale products, you will need to set the 
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+---
+
 ## Wholesale Category
 
 Plugin comes with a custom taxonomy, "Wholesale Category", which is used to determine which products are displayed in the wholesale order modal.
