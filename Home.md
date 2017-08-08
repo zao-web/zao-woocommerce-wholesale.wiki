@@ -1,7 +1,10 @@
 Welcome to the zao-woocommerce-wholesale wiki!
 
-Better structured wiki coming...
-In the meantime, in no particular order:
+In order to be able to generate a wholesale order, you will first need to [set some wholesale users](#wholesaler-user-role).
+
+Once you do so, you will be able to [create a new order](#new-wholesale-order-page) and select from the wholesale users.
+
+After selecting the wholesale user to associate the order with, you can then add products to the order. The [bulk-product modal](#new-wholesale-order-page-modal) should open automatically after selecting the wholesale user.
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
