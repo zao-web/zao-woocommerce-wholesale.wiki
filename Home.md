@@ -34,6 +34,8 @@ For example, if you have a $100 product, and sell it wholesale for $50, this val
 
 [![Wholesale margin product setting](images/wholesale-margin.png)](images/wholesale-margin.png)
 
+The prices will reflect the margin when selecting products in the order add-product modal. If you want to see the original price, simply hover on the price and your browser will display a title tooltip showing the original price.
+
 ## Wholesaler User Role
 
 The plugin registers a new user role, "Wholesaler". Only users which have this role will be available for selection in the "New Wholesale Order" page.
