@@ -8,6 +8,8 @@ After selecting the wholesale user to associate the order with, you can then add
 
 In order to set custom pricing for wholesale products, you will need to set the [Wholesale Pricing Margin](#wholesale-pricing-margin).
 
+---
+
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
@@ -20,8 +22,6 @@ In order to set custom pricing for wholesale products, you will need to set the 
   - [New Wholesale Order Page Modal](#new-wholesale-order-page-modal)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
----
 
 ## Wholesale Category
 
