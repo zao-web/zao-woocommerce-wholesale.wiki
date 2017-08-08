@@ -1,4 +1,4 @@
-Welcome to the zao-woocommerce-wholesale wiki!
+Welcome to the Zao WooCommerce Wholesale Plugin wiki!
 
 In order to be able to generate a wholesale order, you will first need to [set some wholesale users](#wholesaler-user-role).
 
