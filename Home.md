@@ -6,7 +6,7 @@ Once you do so, you will be able to [create a new order](#new-wholesale-order-pa
 
 After selecting the wholesale user to associate the order with, you can then add products to the order. The [bulk-product modal](#new-wholesale-order-page-modal) should open automatically after selecting the wholesale user, showing you all the products and variations that have been set to be in one of the [Wholesale Categories](#wholesale-category).
 
-In order to set custom pricing for wholesale products, you will need to set the [Wholesale Pricing Margin](#wholesale-pricing-margin).
+In order to set custom pricing for the wholesale order context, you will need to set the [Wholesale Pricing Margin](#wholesale-pricing-margin) for each product.
 
 ---
 
