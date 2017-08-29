@@ -78,6 +78,8 @@ define( 'ZWOOWH_SHIPSTATION_API_KEY', 'XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX' );
 define( 'ZWOOWH_SHIPSTATION_API_SECRET', 'XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX' );
 ```
 
+Once you do this, the ShipStation Rates button will be available:
+
 [![ShipStation Integration Button](images/shipstation-integration.png)](images/shipstation-integration.png)
 
 
