@@ -4,3 +4,4 @@
 - [Wholesale Sales Reports](#wholesale-sales-reports)
 - [New Wholesale Order Page](#new-wholesale-order-page)
   - [New Wholesale Order Page Modal](#new-wholesale-order-page-modal)
+- [ShipStation Integration](#shipstation-integration)
