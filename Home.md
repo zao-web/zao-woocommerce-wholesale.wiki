@@ -20,6 +20,7 @@ In order to set custom pricing for the wholesale order context, you will need to
 - [Wholesale Sales Reports](#wholesale-sales-reports)
 - [New Wholesale Order Page](#new-wholesale-order-page)
   - [New Wholesale Order Page Modal](#new-wholesale-order-page-modal)
+- [ShipStation Integration](#shipstation-integration)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -67,3 +68,16 @@ This modal will only display products that:
 * Status is set to "publish".
 
 [![New Wholesale Order Page Modal](images/wholesale-order-page-modal.png)](images/wholesale-order-page-modal.png)
+
+## ShipStation Integration
+
+In order to integrate ShipStation, you need to define your [ShipStation](https://www.shipstation.com/) API keys in your site's `wp-config.php` file:
+
+```php
+define( 'ZWOOWH_SHIPSTATION_API_KEY', 'XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX' );
+define( 'ZWOOWH_SHIPSTATION_API_SECRET', 'XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX' );
+```
+
+[![ShipStation Integration Button](images/shipstation-integration.png)](images/shipstation-integration.png)
+
+
