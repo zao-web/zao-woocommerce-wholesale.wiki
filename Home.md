@@ -21,6 +21,8 @@ In order to set custom pricing for the wholesale order context, you will need to
 - [New Wholesale Order Page](#new-wholesale-order-page)
   - [New Wholesale Order Page Modal](#new-wholesale-order-page-modal)
 - [ShipStation Integration](#shipstation-integration)
+- [Things to be on alert for:](#things-to-be-on-alert-for)
+- [Things to be aware of:](#things-to-be-aware-of)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -82,4 +84,10 @@ Once you do this, the ShipStation Rates button will be available:
 
 [![ShipStation Integration Button](images/shipstation-integration.png)](images/shipstation-integration.png)
 
+## Things to be on alert for:
 
+* WooCommerce possibly implementing auto-stock reduction for manual orders, [#13359](https://github.com/woocommerce/woocommerce/issues/13359).
+
+## Things to be aware of:
+
+Inventory for wholesale order products is not automatically adjusted. You will be required to click the "Reduce all product stock levels" button on the wholesale order edit page in order to reduce the stock for items in the order.
